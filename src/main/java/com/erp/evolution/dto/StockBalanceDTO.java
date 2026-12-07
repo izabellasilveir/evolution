@@ -6,5 +6,5 @@ public record StockBalanceDTO(
         Long id,
         @NotNull Long productId,
         @NotNull Integer onHand,
-        Integer reserved) {
+        @NotNull Integer reserved) {
 }

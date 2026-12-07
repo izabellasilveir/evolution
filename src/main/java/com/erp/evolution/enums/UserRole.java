@@ -3,7 +3,10 @@ package com.erp.evolution.enums;
 public enum UserRole {
 
     ADMIN("admin"),
-    USER("user");
+    USER("user"),
+    SELLER("seller"), 
+    CASHIER("cashier"), 
+    STOCK_KEEPER("stock keeper");
 
     private String role;
 

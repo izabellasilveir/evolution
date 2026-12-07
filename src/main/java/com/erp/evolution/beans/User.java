@@ -42,6 +42,12 @@ public class User implements UserDetails {
     @OneToMany(mappedBy = "user")
     private List<CashMovement> cashMovements;
 
+    @OneToMany(mappedBy = "user")
+    private List<Purchase> purchases;
+
+    @OneToMany(mappedBy = "user")
+    private List<CashRegister> cashRegisters;
+    
     public String getId() {
         return id;
     }

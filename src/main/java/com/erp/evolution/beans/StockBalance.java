@@ -8,6 +8,7 @@ import jakarta.persistence.JoinColumn;
 import jakarta.persistence.MapsId;
 import jakarta.persistence.OneToOne;
 import jakarta.persistence.Table;
+import jakarta.persistence.Version;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -32,7 +33,8 @@ public class StockBalance {
     @Column(name = "on_hand", nullable = false)
     private Integer onHand;
 
-    @Column(name = "reserved")
+    @Column(name = "reserved", nullable = false)
+    @Version
     private Integer reserved;
 
 }

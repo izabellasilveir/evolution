@@ -6,7 +6,9 @@ public enum StatusEnum {
     APPROVED("Approved"),
     IN_PROGRESS("In Progress"),
     CONCLUDED("Concluded"),
-    FAILED("Failed");
+    FAILED("Failed"),
+    QUOTE("Quote"),
+    CANCELED("Canceled");
 
     private String statusName;
 

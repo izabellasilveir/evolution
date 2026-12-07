@@ -13,7 +13,8 @@ public final class CashRegisterConverter {
             return null;
         }
         return new CashRegisterDTO(entity.getId(), entity.getOpeningBalance(),
-                entity.getClosingBalance(), entity.getOpenedAt(), entity.getClosedAt());
+                entity.getClosingBalance(), entity.getOpenedAt(), entity.getClosedAt(),
+            entity.getUser().getId(), entity.getStatus());
     }
 
     public static CashRegister toEntity(CashRegisterDTO dto) {
